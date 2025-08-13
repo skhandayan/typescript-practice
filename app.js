@@ -1,9 +1,15 @@
-var firstInput = document.querySelector('.js-input-1');
-var secondInput = document.querySelector('.js-input-2');
-var buttonElem = document.querySelector('.js-submit-button');
-function add(num1, num2) {
-    return num1 + num2;
+function addFunction(num1, num2, showResult, message) {
+    var result = num1 + num2;
+    if (showResult) {
+        console.log(message + result);
+    }
+    else {
+        console.log('show result is false');
+    }
 }
-buttonElem === null || buttonElem === void 0 ? void 0 : buttonElem.addEventListener('click', function () {
-    console.log("The sum is ".concat(add(+firstInput.value, +secondInput.value)));
-});
+var number1;
+number1 = 5;
+var number2 = 5.4;
+var showResult = true;
+var message = 'The sum is ';
+addFunction(number1, number2, showResult, message);

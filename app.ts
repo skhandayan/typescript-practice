@@ -1,11 +1,17 @@
-const firstInput = document.querySelector('.js-input-1') as HTMLInputElement;
-const secondInput = document.querySelector('.js-input-2') as HTMLInputElement;
-const buttonElem = document.querySelector('.js-submit-button');
+function addFunction(num1 : number, num2 : number, showResult : boolean, message : string) {
+  const result = num1 + num2;
 
-function add(num1 : number, num2 : number) {
-  return num1 + num2;
+  if(showResult){
+    console.log(message + result)
+  } else {
+    console.log('show result is false')
+  }
 }
 
-buttonElem?.addEventListener('click', () => {
-  console.log(`The sum is ${add(+firstInput.value, +secondInput.value)}`)
-})
+let number1: number;
+number1 = 5
+const number2 = 5.4;
+const showResult = true;
+const message = 'The sum is '
+
+addFunction(number1, number2, showResult, message)
