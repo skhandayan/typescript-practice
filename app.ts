@@ -1,25 +1,19 @@
-enum access {ADMIN = 123, MODERATOR = 345, USER = 111}
+type PinoyFreeCoder = number | string;
 
-const student: {
-  name: string;
-  age: number;
-  gender?: string;
-  interest: string[];
-  // access: [number, string ]
-  access: access
-} = {
-  name: 'Juan',
-  age: 19,
-  interest: ['basketball', 'reading'],
-  // access : [1, 'admin'] 
-  access: access.ADMIN
+
+function addOrCombine(data1: PinoyFreeCoder, data2: PinoyFreeCoder) {
+  let result: PinoyFreeCoder;
+
+  if (typeof data1 === 'number' && typeof data2 === 'number'){
+    result = data1 + data2
+  } else {
+    result = data1.toString() + data2.toString()
+  }
+  return result;
 }
 
-if(student.access === access.ADMIN) {
-  console.log('is admin')
-}
+const combineNumbers = addOrCombine(3, 4)
+console.log(combineNumbers)
 
-// if(student.access === 123) {
-//   console.log('is admin')
-// }
-
+const combineString = addOrCombine('Sean', 'Kirk')
+console.log(combineString)

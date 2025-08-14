@@ -1,19 +1,14 @@
-var access;
-(function (access) {
-    access[access["ADMIN"] = 123] = "ADMIN";
-    access[access["MODERATOR"] = 345] = "MODERATOR";
-    access[access["USER"] = 111] = "USER";
-})(access || (access = {}));
-var student = {
-    name: 'Juan',
-    age: 19,
-    interest: ['basketball', 'reading'],
-    // access : [1, 'admin'] 
-    access: access.ADMIN
-};
-if (student.access === access.ADMIN) {
-    console.log('is admin');
+function addOrCombine(data1, data2) {
+    var result;
+    if (typeof data1 === 'number' && typeof data2 === 'number') {
+        result = data1 + data2;
+    }
+    else {
+        result = data1.toString() + data2.toString();
+    }
+    return result;
 }
-// if(student.access === 123) {
-//   console.log('is admin')
-// }
+var combineNumbers = addOrCombine(3, 4);
+console.log(combineNumbers);
+var combineString = addOrCombine('Sean', 'Kirk');
+console.log(combineString);
