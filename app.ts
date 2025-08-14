@@ -1,17 +1,25 @@
-function addFunction(num1 : number, num2 : number, showResult : boolean, message : string) {
-  const result = num1 + num2;
+enum access {ADMIN = 123, MODERATOR = 345, USER = 111}
 
-  if(showResult){
-    console.log(message + result)
-  } else {
-    console.log('show result is false')
-  }
+const student: {
+  name: string;
+  age: number;
+  gender?: string;
+  interest: string[];
+  // access: [number, string ]
+  access: access
+} = {
+  name: 'Juan',
+  age: 19,
+  interest: ['basketball', 'reading'],
+  // access : [1, 'admin'] 
+  access: access.ADMIN
 }
 
-let number1: number;
-number1 = 5
-const number2 = 5.4;
-const showResult = true;
-const message = 'The sum is '
+if(student.access === access.ADMIN) {
+  console.log('is admin')
+}
 
-addFunction(number1, number2, showResult, message)
+// if(student.access === 123) {
+//   console.log('is admin')
+// }
+
