@@ -10,8 +10,6 @@ if(typeof userData === 'string') {
 }
 
 
-
-
 function generateErrorCode(description: string, errorCode: number) : never {
   throw {message: description, code: errorCode}
 }
