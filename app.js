@@ -1,11 +1,15 @@
-function sum(num1, num2) {
-    return num1 + num2;
+var userData;
+var trueData;
+userData = 'now';
+userData = 5;
+if (typeof userData === 'string') {
+    trueData = userData;
 }
-function getResult(num) {
-    var resultString = "Result: ".concat(num);
-    return resultString;
+function generateErrorCode(description, errorCode) {
+    throw { message: description, code: errorCode };
 }
-var addOrGetResult;
-var getResultFunction;
-addOrGetResult = sum;
-getResultFunction = getResult;
+function infiniteLoop() {
+    while (true) { }
+}
+generateErrorCode('Error happened', 502);
+infiniteLoop();

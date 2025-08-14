@@ -1,14 +1,24 @@
-function sum(num1: number, num2: number){
-  return num1 + num2;
+let userData: unknown;
+let trueData: string;
+
+userData = 'now'
+userData = 5
+
+
+if(typeof userData === 'string') {
+  trueData = userData
 }
 
-function getResult(num: number) {
-  let resultString = `Result: ${num}`;
-  return resultString
+
+
+
+function generateErrorCode(description: string, errorCode: number) : never {
+  throw {message: description, code: errorCode}
 }
 
-let addOrGetResult: (num1: number, num2: number) => number;
-let getResultFunction: (num: number) => string
+function infiniteLoop(): never {
+  while(true){}
+}
 
-addOrGetResult = sum;
-getResultFunction = getResult;
+generateErrorCode('Error happened', 502)
+infiniteLoop();
