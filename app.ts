@@ -1,19 +1,14 @@
-type PinoyFreeCoder = number | string;
-
-
-function addOrCombine(data1: PinoyFreeCoder, data2: PinoyFreeCoder) {
-  let result: PinoyFreeCoder;
-
-  if (typeof data1 === 'number' && typeof data2 === 'number'){
-    result = data1 + data2
-  } else {
-    result = data1.toString() + data2.toString()
-  }
-  return result;
+function sum(num1: number, num2: number){
+  return num1 + num2;
 }
 
-const combineNumbers = addOrCombine(3, 4)
-console.log(combineNumbers)
+function getResult(num: number) {
+  let resultString = `Result: ${num}`;
+  return resultString
+}
 
-const combineString = addOrCombine('Sean', 'Kirk')
-console.log(combineString)
+let addOrGetResult: (num1: number, num2: number) => number;
+let getResultFunction: (num: number) => string
+
+addOrGetResult = sum;
+getResultFunction = getResult;
