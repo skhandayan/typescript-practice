@@ -9,7 +9,6 @@ if(typeof userData === 'string') {
   trueData = userData
 }
 
-
 function generateErrorCode(description: string, errorCode: number) : never {
   throw {message: description, code: errorCode}
 }
